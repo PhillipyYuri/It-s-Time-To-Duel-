@@ -75,7 +75,7 @@ Exclusão da conta e dos dados pessoais
 Informações sobre como seus dados são tratados
 Solicitações devem ser enviadas para:
 
-[SEU EMAIL DE CONTATO]
+phired25@gmail.com
 
 9. Alterações nesta política
 
